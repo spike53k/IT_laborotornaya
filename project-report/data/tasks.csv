@@ -1,1 +1,9 @@
-
+id;title;status;priority;hours
+1;Исправить авторизацию;new;high;10
+2;Проверить сборку;done;high;4
+3;Обновить документацию;new;medium;2
+4;Проверить API;in_progress;high;2
+5;Исправить вёрстку;in_progress;low;5
+6;Написать тесты;done;medium;6
+7;"Экспорт задач; CSV";new;high;3
+8;Добавить подсказку;done;low;1
